@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You 🩵</title>
+
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, #ff758c, #ff4d6d);
+}
+
+/* CONTAINER */
+.container {
+  width: 100%;
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  padding: 80px 20px;
+  position: relative;
+  z-index: 10;
+}
+
+/* TEXT */
+h1 {
+  font-size: 3em;
+  color: #800020;
+}
+
+p {
+  font-size: 1.3em;
+  line-height: 1.8;
+  color: #66001a;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* BUTTON */
+button {
+  margin-top: 30px;
+  padding: 16px 32px;
+  font-size: 20px;
+  border: none;
+  border-radius: 40px;
+  background: white;
+  color: #ff4d6d;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #ffe4ec;
+}
+
+/* HEARTS */
+.heart {
+  position: fixed;
+  bottom: -50px;
+  color: #ff1e56;
+  animation: floatUp linear infinite;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* IMAGE */
+img {
+  width: 250px;
+  border-radius: 20px;
+  margin-top: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="content">
+  <h1>Hey Chaitamma 🩵</h1>
+  <p>I know things felt a little off these past two days...</p>
+  <button onclick="showMessage()">Please read this 🥺</button>
+</div>
+
+<script>
+
+/* HEARTS */
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "💗";
+
+  heart.style.left = Math.random() * window.innerWidth + "px";
+  heart.style.fontSize = (18 + Math.random() * 25) + "px";
+  heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 6000);
+}
+
+setInterval(createHeart, 250);
+
+/* MESSAGE */
+function showMessage() {
+  document.getElementById("content").innerHTML = `
+    <h1>🩵</h1>
+    <p>
+Hmmm flex ani kaadu gaani 3 years unnam enno sarlu thittukunnam oddu ankunnam but malli kalustham chulakana ani kaadu naku "Nammakam" kalustham malli ani kani ee sari ekdo oo daggara thaggindi thelitledu enduku ala ani kaani efforts matters kda kalsina kalavakapoina kalavali ane ankuntam kabatti efforts pedtham iddaram!!! so nenu actually i was planning this type of website or else oka app laga cheddam nee bday ki ani plan lo unde dani kosam search kuda chesthunna kaani munde cheyyalsosthundi but ala ani bday ki cheykunda undanu apdu inkonchem gattiga plan chesthaaa!!! so entanteee expectations untayy ra naku...avi thagginchaniki time padthadii and na gurinchi nakante neeke baga thelsu what am I?? anii and nenu dooram ga undadaniki reason okate na valla nuv badapadakudadu ani bcs na valla u have been suffering a lot naku thelsu kaani na mind control lo undatledu nuv annatte im trying to control and ill make sure it happens kaani aa process lo ededo matladthunna im really sorry nenu edi ninnu ibbandi pettali ani kavaalani cheynu.....and epdu cheppede if u and me become strangers then that will be the last tym nenu inko frndship ni nammali anna kashtame not kashtam its impossible....!!!seee natho inni years evru leru just okati rendu clashes ke all left me but you are with me and prathi sari low unnappudu support ichav and been a backbone for me and i want you to be like that forever and ill be your supporter everytime and okate adgutha ninnu ila texting lo fights jariginappudu just once oksari call lo maatladkunte settle avthadi ani naa feeling just once anthe its a requesttt ra anthe bcs i dont wanna loose youuuuu kdaaaa anduke im requesting for thissss!!pleaseeeeeeeeeeeeee!!!!😩😩😩
+<br><br>
+At last my bujji bestooo im very sorry for what i have done pleaseee!!!!maaaf kardooo madam jiii im sorryyyy!!!🙇🙇🙇
+<br><br>
+🩵I LOVE YOU🩵
+<br><br>
+To my bangaramm.....🩵<br>
+From your headache....😠<br><br>
+Sorryy chaitammaaa...!!!!!!!!!!!
+    </p>
+
+    <button onclick="finalPage()">🩵 Can we fix this?</button>
+  `;
+}
+
+/* FINAL PAGE WITH MUSIC */
+function finalPage() {
+  document.getElementById("content").innerHTML = `
+    <h1>🩵</h1>
+
+    <img src="photo.jpg">
+
+    <p style="margin-top:20px;">
+      nakuuu thelsuu its not original AI ani butt favvvv onee !!🫶<br><br>
+      i hope ee sari AI kakunda original ga iddaram kalsi pic theeskuntam anii waitingggg nannaaa lets make it happennn!!!!🥰🥰
+    </p>
+
+    <audio autoplay loop>
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+  `;
+}
+
+</script>
+
+</body>
+</html>
